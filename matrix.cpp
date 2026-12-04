@@ -29,7 +29,7 @@ double measureAvgMs(Func&& fn) {
     }
     auto end = clock::now();
     std::chrono::duration<double, std::milli> total_ms = end - start;
-    return total_ms.count() / runs:
+    return total_ms.count() / runs;
 }
 
 void write_row(char val){

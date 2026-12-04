@@ -3,14 +3,14 @@ CXXFLAGS:= -std=c++17 -O0 -Wall -Wextra
 TARGET 	:= matrix
 SRC		:= matrix.cpp
 
-.Phony: all run clean
+.PHONY: all run clean
 
 all: $(TARGET)
 
 $(TARGET): $(SRC)
-	$(CXX) $(CXXFLAGS) $(SRC) -o $TARGET
+	$(CXX) $(CXXFLAGS) $(SRC) -o $(TARGET)
 
-run: $(TARGET): $(SRC)
+run: $(TARGET)
 	./$(TARGET)
 
 clean:
