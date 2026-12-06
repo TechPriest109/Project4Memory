@@ -11,10 +11,15 @@
 
     Make file created.
 
-# James Isbell
+# James-Isbell
     Git Commit #2
-    /*Fill fixes in here*/
+    Fixed makefile errors
+    Changed a colon to a semicolon (Not enough coffee? Lol)
 
 # Tj15
     Git Commit #3
     Just commented out the code
+
+# James-Isbell
+    Git Commit #4
+    Polished ReportExperimental and completed reportPF
